@@ -12,6 +12,5 @@ Welcome to the can1001 wiki!
 
 ## CI(Continuous Integration)
 Jenkis(Hudson), ALM
-```
-CI는 지속적으로 빌드와 테스트를 자동화하여 변경 내용에 의해서 기존 코드가 오작동하는 것을 조기에 발견한다는 것이다.
-```
+
+### CI는 지속적으로 빌드와 테스트를 자동화하여 변경 내용에 의해서 기존 코드가 오작동하는 것을 조기에 발견한다는 것이다.
